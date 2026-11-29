@@ -1,6 +1,216 @@
 {
- "generated_at": "2026-11-28T14:26:39+00:00",
+ "generated_at": "2026-11-29T14:28:50+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-11-29T14:28:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1556,
+   "title": "[GoogleNews] ASP Destra Secchia: concorso per operatori sociali, serve la laurea triennale in ambito sociale o educativo - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1556"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1555,
+   "title": "[GoogleNews] ASL Viterbo: concorso per 22 infermieri, assunzioni a tempo indeterminato - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1555"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1554,
+   "title": "[GoogleNews] Comune di Venezia: concorsi per 7 diplomati e laureati tecnici - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1554"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1553,
+   "title": "[GoogleNews] Arsenale Militare Marittimo di Taranto: 157 nuove assunzioni di personale civile in arrivo e nuovi investimenti - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1553"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1552,
+   "title": "[GoogleNews] \"Parentopoli\" in Calabria, è sconto frontale sui concorsi: «Il bando per la moglie porta la sua firma» (NOMI) - Zoom24",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1552"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1551,
+   "title": "[GoogleNews] Concorsi pubblici | Presunte irregolarità in cinque Comuni calabresi, segnalazione all’Anac - La Novità Online",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1551"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1550,
+   "title": "[GoogleNews] Cosfel approva 175 assunzioni nei Comuni: nuovi posti di lavoro in Calabria, Campania, Puglia e Lazio - Concorsi Pubblici",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1550"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:44Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1549,
+   "title": "[GoogleNews] Nuove assunzioni all’Asp di Siracusa - in sanitas",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1549"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1548,
+   "title": "[GoogleNews] Reggio Emilia, Comune di Scandiano: concorso per collaboratori (operai), con qualifica triennale - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1548"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1547,
+   "title": "[GoogleNews] IX edizione Concorso “Diventa Giornalista”: il video completo della premiazione - NewSicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1547"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:28Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1546,
+   "title": "[Scadenzario] #20 Incentivo stabilizzazione under 35 (reminder finale) — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1546"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1545,
+   "title": "[Scadenzario] #8 SFL — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1545"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1544,
+   "title": "[Scadenzario] #6 ADI — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1544"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1543,
+   "title": "[Scadenzario] #5 Assegno unico — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1543"
+  },
+  {
+   "createdAt": "2026-11-29T14:28:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1542,
+   "title": "[Scadenzario] #4 NASpI — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1542"
+  },
   {
    "createdAt": "2026-11-28T14:26:38Z",
    "labels": [
@@ -1190,216 +1400,6 @@
    "number": 1457,
    "title": "[GoogleNews] Arrestato il sesto indagato per rapina aggravata in concorso ad una gioielleria di Rizziconi - IlDispaccio",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1457"
-  },
-  {
-   "createdAt": "2026-11-21T13:39:09Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1456,
-   "title": "[GoogleNews] Rosarno, concorso per funzionario amministrativo-contabile. Pronestì: “basta leggere le carte prima di fare rumore e confusione” -",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1456"
-  },
-  {
-   "createdAt": "2026-11-21T13:39:08Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1455,
-   "title": "[GoogleNews] Nasce QANAT, il Polo per l'innovazione in Sicilia guidato da PwC: bando aperto per startup e nuove imprese - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1455"
-  },
-  {
-   "createdAt": "2026-11-21T13:39:08Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1454,
-   "title": "[GoogleNews] Sicilia, più rigore nella selezione dei manager sanità: ok da giunta Schifani. Ma la commissione propone e la politica dispone 10/",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1454"
-  },
-  {
-   "createdAt": "2026-11-21T13:39:07Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1453,
-   "title": "[GoogleNews] Bando turismo Campania 2026: FUNT al 60%, domande chiuse il 4 novembre - Incentivimpresa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1453"
-  },
-  {
-   "createdAt": "2026-11-21T13:39:07Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1452,
-   "title": "[GoogleNews] Concorsi Regione, pubblicate le graduatorie dei vincitori: funzionari per i Cpi e ispettori del lavoro - SiracusaOggi.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1452"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:42Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1451,
-   "title": "[GoogleNews] Graduatoria beneficiari Carta “Dedicata a te” erogata dall’INPS - www.halleyweb.com",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1451"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:42Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1450,
-   "title": "[GoogleNews] Il Seguenza di Messina vince il Concorso nazionale di Filosofia: primo posto alla 4A con un video su Spinoza - Gazzetta del Sud",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1450"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:41Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1449,
-   "title": "[GoogleNews] “Pelorias – Lettura e voci del territorio”: lunedì 23 novembre ore 11.00 la Sala Ovale del Comune di Messina ospita la presentazio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1449"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:41Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1448,
-   "title": "[GoogleNews] Concorso Nazionale Video di Filosofia: vince Messina, 3ª Caltanissetta - Il Mediterraneo 24",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1448"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:40Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1447,
-   "title": "[GoogleNews] Spinoza e le inquietudini dei giovani: da Messina a Milano, l’Italia dei licei si racconta al Concorso Nazionale Video di Filosofi",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1447"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:40Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1446,
-   "title": "[GoogleNews] Concorso AST, i candidati contestano la preselezione: chiesto annullamento - Quotidiano di Palermo",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1446"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:39Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1445,
-   "title": "[GoogleNews] AST, FIGUCCIA (LEGA): “GARANTIRE PARITÀ DI ACCESSO AL CONCORSO. TUTTI I CANDIDATI AMMESSI ALLA PROVA PRATICA” - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1445"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1444,
-   "title": "[GoogleNews] Beni culturali, entrano in servizio dieci nuovi archeologi. Scarpinato: \"Dopo trent’anni nuova stagione di concorsi in Sicilia\" - ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1444"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1443,
-   "title": "[GoogleNews] Pesca in Sicilia, bando per gli indennizzi ai marittimi: 10,8 milioni per i cicloni Harry e Oriana - Siracusa Press",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1443"
-  },
-  {
-   "createdAt": "2026-11-20T14:15:37Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1442,
-   "title": "[GoogleNews] Concorsi Regione Siciliana: pubblicate le graduatorie dei vincitori - Televallo",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1442"
   }
  ]
 }
