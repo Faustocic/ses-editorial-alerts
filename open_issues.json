@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-04T06:14:27+00:00",
+ "generated_at": "2026-12-05T14:38:09+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-05T14:38:08Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1609,
+   "title": "[GoogleNews] Nuovo ospedale di Siracusa, Schifani: «Bando entro fine anno» - in sanitas",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1609"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:08Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1608,
+   "title": "[GoogleNews] Concorso ASP di Catania Collaboratori Amministrativi da 40 posti: Esiti delle prove orali - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1608"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:07Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1607,
+   "title": "[GoogleNews] Reggio Calabria, apre il nuovo McDonald’s sul Corso Garibaldi: 47 assunzioni, 200 posti e grande festa inaugurale - StrettoWeb",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1607"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:06Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1606,
+   "title": "[GoogleNews] Messina: contributi ai caregiver familiari, pubblicata la graduatoria del Distretto socio-sanitario D26 - StrettoWeb",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1606"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:06Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1605,
+   "title": "[GoogleNews] Concorsi in sanità, 13 posti da dirigente medico all’Asp di Caltanissetta: domande entro il 31 dicembre - BlogSicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1605"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:05Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1604,
+   "title": "[GoogleNews] Nuovo ospedale di Siracusa, bando entro fine anno - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1604"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:05Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1603,
+   "title": "[GoogleNews] Nuovo ospedale di Siracusa, Gennuso (FI): «Grazie al presidente Schifani, mantenuto l’impegno con il territorio. Adesso avanti con",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1603"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:04Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1602,
+   "title": "[GoogleNews] Nuovo ospedale di Siracusa, Schifani: \"Entro fine anno Invitalia pubblicherà il bando\" - SiracusaOggi.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1602"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:04Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1601,
+   "title": "[GoogleNews] Premio Internazionale del Concorso Letterario «La Rosa Blu» - Anffas",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1601"
+  },
+  {
+   "createdAt": "2026-12-05T14:38:03Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1600,
+   "title": "[GoogleNews] Pensione da preside negata dopo il concorso annullato: maxi-risarcimento da 357mila euro per marito e figli. La decisione della Co",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1600"
+  },
+  {
+   "createdAt": "2026-12-05T14:37:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1599,
+   "title": "INPS: Numero beneficiari disoccupazione agricola per tipologia di trattamento 2011-2014 - INPS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1599"
+  },
   {
    "createdAt": "2026-12-04T06:14:25Z",
    "labels": [
@@ -1246,160 +1400,6 @@
    "number": 1510,
    "title": "[Scadenzario] #1 Pagamenti INPS (hub) — dicembre 2026",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1510"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:08Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1509,
-   "title": "[Scadenzario] #2 Pensioni — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1509"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:07Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1508,
-   "title": "INPS: Pensioni: aggiornate le domande per il cumulo dei periodi assicurativi - INPS",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1508"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:39Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1507,
-   "title": "[GoogleNews] Polizia di Stato, concorso per 1.000 vice ispettori: ecco chi può partecipare e come candidarsi - Calabria 7",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1507"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1506,
-   "title": "[GoogleNews] Idonei ai concorsi | La deputata Loizzo chiede un’intesa sulla legge in Calabria - La Novità Online",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1506"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1505,
-   "title": "[GoogleNews] Concorsi pubblici, il Comitato PA Calabria a De Cicco - Calabria News 24",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1505"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1504,
-   "title": "[GoogleNews] Concorsi Regione Calabria, svolta per centinaia di idonei: proposta di legge per prorogare le graduatorie di 24 mesi. Tassone: “Or",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1504"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:21Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1503,
-   "title": "[GoogleNews] Università per Stranieri di Reggio Calabria: al al via i concorsi pubblici, tre posti messi in palio - Gazzetta del Sud",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1503"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:20Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1502,
-   "title": "[GoogleNews] Università per Stranieri Dante Alighieri, al via i concorsi pubblici per tre nuovi posti · ilreggino.it - Il Reggino",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1502"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:13Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1501,
-   "title": "[GoogleNews] Selezione per tirocini curriculari presso il Palazzo del Quirinale e la Riserva Naturale Statale “Tenuta presidenziale di Castelpo",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1501"
-  },
-  {
-   "createdAt": "2026-11-25T15:56:11Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1500,
-   "title": "[GoogleNews] Concorsi all’Asp di Ragusa: individuati 45 vincitori - in sanitas",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1500"
-  },
-  {
-   "createdAt": "2026-11-25T15:55:58Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1499,
-   "title": "[GoogleNews] Memo Show 2026 ad Acireale: il modellismo tra passione, concorso e logistica su scala nazionale - Il Fatto di Catania",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1499"
   }
  ]
 }
