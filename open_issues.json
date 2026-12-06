@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-05T14:38:09+00:00",
+ "generated_at": "2026-12-06T14:37:55+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-06T14:37:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1619,
+   "title": "[GoogleNews] Floridia, cinque posti da istruttore di vigilanza: concorso per il Comune - Sicilianews24.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1619"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1618,
+   "title": "[GoogleNews] Comune di Enna, concorso per due agenti di Polizia locale: domanda entro il 9 dicembre - Sicilianews24.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1618"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1617,
+   "title": "[GoogleNews] Comune di Como assume diplomati, istruttori amministrativi, assunzioni a tempo indeterminato - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1617"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1616,
+   "title": "[GoogleNews] Bovalino, Premio letterario Mario La Cava: ecco i dieci romanzi in concorso per la decima edizione - StrettoWeb",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1616"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1615,
+   "title": "[GoogleNews] La magia del Natale torna nella VI municipalità, al via il concorso dei presepi - MessinaToday",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1615"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1614,
+   "title": "[GoogleNews] Contributi ai caregiver familiari, pubblicata la graduatoria del Distretto socio-sanitario D26 - Città di Messina",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1614"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1613,
+   "title": "[GoogleNews] San Cataldo, terzo posto per Salvatore Amico al Concorso di Poesia “Versi in versi” - il Fatto Nisseno",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1613"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1612,
+   "title": "[GoogleNews] Ribera, lavori in via Taranto: pubblicato il bando di gara da 1,4 milioni di euro - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1612"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1611,
+   "title": "[GoogleNews] Teatri Riflessi: 575 candidature da 61 paesi per il Concorso Internazionale di Corti Performativi - Aise.it - Agenzia Internaziona",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1611"
+  },
+  {
+   "createdAt": "2026-12-06T14:37:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1610,
+   "title": "[GoogleNews] Concorso per dirigenti scolastici annullato, salvi gli effetti sulla pensione - Sinergie di Scuola",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1610"
+  },
   {
    "createdAt": "2026-12-05T14:38:08Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1520,
    "title": "[GoogleNews] Aggiudicato il concorso per la nuova stazione marittima di Siracusa - Shipping Italy",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1520"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1519,
-   "title": "[GoogleNews] Dal Canada a Catania. Il rientro e le domande rimaste senza risposta per il concorso di professore di prima fascia anestesista Pol",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1519"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1518,
-   "title": "[GoogleNews] Cosfel approva 175 assunzioni nei Comuni: via libera in Calabria, Campania, Puglia e Lazio - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1518"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:29Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1517,
-   "title": "[GoogleNews] Accademia Belle Arti Reggio Calabria cerca docenti in varie discipline, selezione per soli titoli - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1517"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1516,
-   "title": "[GoogleNews] PA riforma dei concorsi per dirigenti | psicologo in commissione competenze digitali e nuove regole per gli avanzamenti interni - ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1516"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1515,
-   "title": "[GoogleNews] Bando indennizzi pesca gambero rosso, 4,3 milioni ai marittimi - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1515"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1514,
-   "title": "[GoogleNews] Assunzioni docenti 2027/28, 37 mila posti in tre canali - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1514"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1513,
-   "title": "[GoogleNews] Concorsi Pubblici Dicembre 2026: oltre 4200 assunzioni, bandi e scadenze - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1513"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1512,
-   "title": "[GoogleNews] Torna Miglior Sommelier dell’Etna, il concorso di Ais Sicilia che premia il più bravo tastevin dei vini vulcanici - Siciliafan",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1512"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1511,
-   "title": "[GoogleNews] Concorsi scuola 2026/2027, i bandi in arrivo e le scadenze: la guida completa - LiveUniCT – Notizie su Catania e Università",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1511"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:08Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1510,
-   "title": "[Scadenzario] #1 Pagamenti INPS (hub) — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1510"
   }
  ]
 }
