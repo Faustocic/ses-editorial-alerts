@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-06T14:37:55+00:00",
+ "generated_at": "2026-12-07T17:25:57+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-07T17:25:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1629,
+   "title": "[GoogleNews] Agenzia delle Entrate Bolzano: riaperto il concorso per 5 assistenti diplomati, disabili - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1629"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1628,
+   "title": "[GoogleNews] San Michele di Ganzaria, concorso per uno specialista informatico digitale: un posto a tempo indeterminato - Sicilianews24.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1628"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1627,
+   "title": "[GoogleNews] Abruzzo, Provincia di Chieti: concorso per diplomati, disabili - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1627"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1626,
+   "title": "[GoogleNews] Asl Benevento: 160 assunzioni di tecnici, infermieri, OSS, medici e impiegati nel 2027, anche con nuovi concorsi - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1626"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1625,
+   "title": "[GoogleNews] Sanità Basilicata: 1.172 assunzioni nel 2027 per medici, infermieri e OSS, via libera ai piani - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1625"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1624,
+   "title": "[GoogleNews] Concorsi pubblici in provincia di Catania, posti disponibili per amministrativi, assistenti sociali e informatici - LiveUniCT – No",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1624"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1623,
+   "title": "[GoogleNews] Messina, volano accuse sui conti del Comune: la Commissione vota senza i revisori. Scurria abbandona la seduta e accusa: “è una fa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1623"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1622,
+   "title": "[GoogleNews] Concorso Azienda Ospedaliera Villa Sofia - Cervello 2026: da 169 posti - Come prepararsi - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1622"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1621,
+   "title": "[GoogleNews] Scuola e memoria a Favara: al Castello Chiaramonte i premi del concorso su Calogero Marrone - Sicilia Target",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1621"
+  },
+  {
+   "createdAt": "2026-12-07T17:25:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1620,
+   "title": "[GoogleNews] Pensione sottostimata per concorso annullato, l'INPS dovrà pagare oltre 357mila euro agli eredi di una dirigente scolastica - Tecn",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1620"
+  },
   {
    "createdAt": "2026-12-06T14:37:52Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1530,
    "title": "[GoogleNews] L’Asp Messina su più fronti tra assunzioni, Londra e Arezzo - EventiPress",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1530"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:34Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1529,
-   "title": "[GoogleNews] Catania, si scaldano i motori del concorso “Miglior Sommelier dell’Etna 2026” - Zerouno TV",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1529"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1528,
-   "title": "[GoogleNews] Il Liceo Seguenza di Messina vince la terza edizione del Concorso Nazionale Video di Filosofia - Tempostretto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1528"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1527,
-   "title": "[GoogleNews] «L'acqua che vogliamo», presentato all'Annunziata il concorso per le scuole della Città Metropolitana di Messina - Easy News Press",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1527"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:32Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1526,
-   "title": "[GoogleNews] Pubblicato il nuovo bando per 80 voucher: domande online dall’1 al 20 dicembre 2026. Aggiornato il link per la presentazione delle",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1526"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:31Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1525,
-   "title": "[GoogleNews] Concorso docenti, nuovi punteggi: 3 punti per anno di servizio - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1525"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1524,
-   "title": "[GoogleNews] IX edizione Concorso \"Diventa Giornalista\", NewSicilia premia i cronisti del \"domani\" - NewSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1524"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1523,
-   "title": "[GoogleNews] Regionali, pubblicate le graduatorie per le progressioni economiche: riconoscimento per migliaia di dipendenti - PalermoToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1523"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:29Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1522,
-   "title": "[GoogleNews] Concorso medici dell’Asp di Messina, c’è l’avviso per sorteggiare le commissioni - Sanità in Sicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1522"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:18Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1521,
-   "title": "INPS: 52850 - Osservatorio sulle Politiche Occupazionali e del Lavoro: Nel 2025 supera i 2,3 milioni il numero medio di lavora",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1521"
-  },
-  {
-   "createdAt": "2026-11-26T15:36:31Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1520,
-   "title": "[GoogleNews] Aggiudicato il concorso per la nuova stazione marittima di Siracusa - Shipping Italy",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1520"
   }
  ]
 }
