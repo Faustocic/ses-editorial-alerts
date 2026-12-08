@@ -1,6 +1,216 @@
 {
- "generated_at": "2026-12-07T17:25:57+00:00",
+ "generated_at": "2026-12-08T17:01:32+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-08T17:01:30Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1644,
+   "title": "[GoogleNews] Concorsi pubblici, gli idonei chiedono la proroga anche per ASP e aziende ospedaliere - La Nuova Calabria",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1644"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:30Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1643,
+   "title": "[GoogleNews] Concorsi in Calabria, dimezzata la proroga delle graduatorie degli idonei: così si alimentano false speranze - Il Fatto Quotidiano",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1643"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:29Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1642,
+   "title": "[GoogleNews] Finanziaria siciliana, pioggia di assunzioni e aumenti: 750 ex sportellisti al Ciapi. Il sospetto della manovra elettorale - L'eco",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1642"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:28Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1641,
+   "title": "[GoogleNews] Stabilizzazioni Asp Catania, i contratti scaduti e il “silenzio totale”: i lavoratori chiedono certezze - QdS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1641"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1640,
+   "title": "[GoogleNews] Servizio civile, Asp Messina partecipa al Bando per la selezione di 38 operatori volontari 02/09/2023 - L'eco del sud",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1640"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1639,
+   "title": "[GoogleNews] I fondi antiracket cancellati. Nuovo bando del Comune di Palermo - Giornale di Sicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1639"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1638,
+   "title": "[GoogleNews] Condizionatori nelle scuole, Palermo resta fuori. Flc Cgil: «Ritardo inaccettabile del Comune. Il bando ha premiato i più veloci -",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1638"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1637,
+   "title": "[GoogleNews] Condizionatori a scuola, Palermo resta fuori dai fondi: il Comune ha partecipato al bando nove giorni dopo l'apertura - Tecnica de",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1637"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1636,
+   "title": "[GoogleNews] Comune di Palermo ritarda il click ed è fuori dal bando sui fondi per i condizionatori a scuola - la Repubblica",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1636"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1635,
+   "title": "[GoogleNews] Concorsi pubblici 8 dicembre, sei avvisi su inPA: il Formez cerca otto collaboratori - BlogSicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1635"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:01Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1634,
+   "title": "[Scadenzario] #C Refresh di metà mese dell'hub + controllo slittamenti — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1634"
+  },
+  {
+   "createdAt": "2026-12-08T17:01:00Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1633,
+   "title": "[Scadenzario] #18 ISEE [anno]: documenti e scadenze — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1633"
+  },
+  {
+   "createdAt": "2026-12-08T17:00:59Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1632,
+   "title": "[Scadenzario] #17 Calendario pensioni [anno] mese per mese — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1632"
+  },
+  {
+   "createdAt": "2026-12-08T17:00:58Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1631,
+   "title": "[Scadenzario] #7 Stipendi NoiPA — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1631"
+  },
+  {
+   "createdAt": "2026-12-08T17:00:57Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1630,
+   "title": "[Scadenzario] #21 ADI: rinnovo e prima mensilità al 50% — dicembre 2026",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1630"
+  },
   {
    "createdAt": "2026-12-07T17:25:52Z",
    "labels": [
@@ -1190,216 +1400,6 @@
    "number": 1545,
    "title": "[Scadenzario] #8 SFL — dicembre 2026",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1545"
-  },
-  {
-   "createdAt": "2026-11-29T14:28:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1544,
-   "title": "[Scadenzario] #6 ADI — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1544"
-  },
-  {
-   "createdAt": "2026-11-29T14:28:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1543,
-   "title": "[Scadenzario] #5 Assegno unico — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1543"
-  },
-  {
-   "createdAt": "2026-11-29T14:28:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1542,
-   "title": "[Scadenzario] #4 NASpI — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1542"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1541,
-   "title": "[GoogleNews] Università per stranieri, al via i concorsi pubblici per tre nuovi posti: come partecipare - ReggioToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1541"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1540,
-   "title": "[GoogleNews] Concorsi pubblici università stranieri Reggio Calabria - Ntacalabria.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1540"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:37Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1539,
-   "title": "[GoogleNews] I Comuni non assumono i vincitori del loro concorso, Zangrillo li striglia: \"Rischiate le cause\" - Il Fatto Quotidiano",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1539"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:37Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1538,
-   "title": "[GoogleNews] Concorso docenti 2027: 13.868 posti, ecco requisiti e prove - SiciliaTv.org",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1538"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:36Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1537,
-   "title": "[GoogleNews] Rispunta la corsia preferenziale per l'assunzione dei dirigenti alla Regione - LiveSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1537"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:35Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1536,
-   "title": "[GoogleNews] Assunzioni Polizia locale nel Palermitano, comune apre nuovo concorso - Diretta Sicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1536"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:35Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1535,
-   "title": "[GoogleNews] \"Cultura della legalità e libertà di informazione, al via la sesta edizione del concorso della Prefettura nelle scuole - Assostamp",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1535"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:34Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1534,
-   "title": "[GoogleNews] Stabilizzazioni all'Asp di Catania, Cantone (M5S) interroga il governo: \"Servono tempi certi\" - CataniaToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1534"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1533,
-   "title": "[GoogleNews] [RISERVA FFAA] Concorso 1 posto istruttore amministrativo — Comune di Rosarno (scad. 28/12/2026) - www.grnet.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1533"
-  },
-  {
-   "createdAt": "2026-11-28T14:26:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1532,
-   "title": "[GoogleNews] Comune, via al bando per nuovi tirocini a 600 euro - Messina Oggi",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1532"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:35Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1531,
-   "title": "[GoogleNews] Siracusa | Asp, concorso per 34 medici a tempo indeterminato - Webmarte.tv",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1531"
-  },
-  {
-   "createdAt": "2026-11-27T15:27:35Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1530,
-   "title": "[GoogleNews] L’Asp Messina su più fronti tra assunzioni, Londra e Arezzo - EventiPress",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1530"
   }
  ]
 }
