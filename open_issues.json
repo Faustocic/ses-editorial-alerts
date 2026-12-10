@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-09T19:15:54+00:00",
+ "generated_at": "2026-12-10T21:12:17+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-10T21:12:16Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1664,
+   "title": "[GoogleNews] Ventitré automobili rubate nella provincia di Messina, private di parti e componenti e poi abbandonate in un tunnel nel territorio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1664"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:15Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1663,
+   "title": "[GoogleNews] Asp Agrigento, categorie protette: assunzione di 3 assistenti amministrativi - SiciliaOnPress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1663"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:15Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1662,
+   "title": "[GoogleNews] Concorso Docenti 2027: bando in arrivo per 13.868 posti, DPCM firmato - LiveUniCT – Notizie su Catania e Università",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1662"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1661,
+   "title": "[GoogleNews] Diamante, concorso per i vigili urbani: Pascale chiede l’annullamento - miocomune.tv",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1661"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1660,
+   "title": "[GoogleNews] Reggio Calabria, assunzioni al Gom e pressioni sugli appalti: 40 indagati - Calabria inchieste",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1660"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1659,
+   "title": "[GoogleNews] Cosenza, Comune di Castrovillari: selezione per diplomati, Ufficio del Sindaco - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1659"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:12Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1658,
+   "title": "[GoogleNews] ’Ndrangheta a Reggio Calabria, 40 indagati: assunzioni imposte all'ospedale e tangenti sugli appalti – NOMI · LaC News24 - LaC New",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1658"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1657,
+   "title": "[GoogleNews] Un ordine del giorno per garantire subito il servizio ai cittadini. Gruppo Scurria: \"Dispensari farmaceutici nei villaggi di Gesso",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1657"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1656,
+   "title": "[GoogleNews] Bando Borghi di Natale: Agrigento con riserva, ok 11 comuni - SiciliaOnPress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1656"
+  },
+  {
+   "createdAt": "2026-12-10T21:12:10Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1655,
+   "title": "[GoogleNews] Bando Ripresa Sicilia, quasi 5 milioni di investimenti alla Casa di cura Macchiarella - PalermoToday",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1655"
+  },
   {
    "createdAt": "2026-12-09T19:15:53Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1565,
    "title": "[GoogleNews] Puglia, Comune di Altamura: concorso per laureati, funzionari amministrativi - Ti Consiglio",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1565"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:31Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1564,
-   "title": "[GoogleNews] Concorso MIC per 1800 Assistenti diplomati: bando, requisiti e prove - Cammino Diritto – Formazione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1564"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1563,
-   "title": "[GoogleNews] A Cremona città della Musica la presentazione del prestigioso concorso musicale europeo Lions Thomass Kuti per violino - Cremona S",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1563"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1562,
-   "title": "[GoogleNews] Bando pubblico 2026 di concessione gratuita a terzi aventi diritto di immobili confiscati alla criminalità’ organizzata facenti pa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1562"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:29Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1561,
-   "title": "[GoogleNews] Concorsi pubblici dicembre 2026: tutti i bandi nazionali in scadenza, posti e requisiti - LiveUniCT – Notizie su Catania e Univers",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1561"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1560,
-   "title": "[GoogleNews] ASL di Alessandria: selezione per 100 assunzioni di infermieri - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1560"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1559,
-   "title": "[GoogleNews] Messina: la Città Metropolitana presenta il concorso per le scuole «L’acqua che vogliamo» - 98zero",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1559"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1558,
-   "title": "[GoogleNews] Polizia, mille posti per laureati: quattro concorsi e sedi scelte su base provinciale - MessinaToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1558"
-  },
-  {
-   "createdAt": "2026-11-30T17:17:11Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1557,
-   "title": "INPS: Pensioni: a dicembre quattordicesima e importo aggiuntivo - INPS",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1557"
-  },
-  {
-   "createdAt": "2026-11-29T14:28:49Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1556,
-   "title": "[GoogleNews] ASP Destra Secchia: concorso per operatori sociali, serve la laurea triennale in ambito sociale o educativo - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1556"
-  },
-  {
-   "createdAt": "2026-11-29T14:28:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1555,
-   "title": "[GoogleNews] ASL Viterbo: concorso per 22 infermieri, assunzioni a tempo indeterminato - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1555"
   }
  ]
 }
