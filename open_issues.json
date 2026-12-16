@@ -1,6 +1,188 @@
 {
- "generated_at": "2026-12-16T01:27:40+00:00",
+ "generated_at": "2026-12-16T16:14:54+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-16T16:14:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1727,
+   "title": "[GoogleNews] Comune di Palermo, il Csa-Cisal proclama lo stato di agitazione del personale: ritardi su contratti e assunzioni - Palermomania.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1727"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1726,
+   "title": "[GoogleNews] Palermo, idonei Ripam contro il Comune: “Graduatoria pronta ma pensano a nuovo concorso” - Direttasicilia.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1726"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1725,
+   "title": "[GoogleNews] Concorso Docenti Secondaria 2027, pubblicato il bando per 6200 posti: ecco i requisiti, le prove e come fare domanda - Ti Consigli",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1725"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1724,
+   "title": "[GoogleNews] Salerno, Comunità Montana Alburni: concorso per diplomati, istruttori amministrativi - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1724"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1723,
+   "title": "[GoogleNews] Bari, Comune di Noci cerca diplomati, assunzione per l’Ufficio del Sindaco - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1723"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1722,
+   "title": "[GoogleNews] Catania, Comune di Belpasso: concorsi per laureati, ruolo funzionari (anche con laurea triennale) - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1722"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1721,
+   "title": "[GoogleNews] Chieti, la 2 A della scuola Antonelli vince il concorso Io, scelgo - News Istruzione",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1721"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1720,
+   "title": "[GoogleNews] Concorso Comune di Belpasso per funzionari: requisiti e come fare domanda - LiveUniCT – Notizie su Catania e Università",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1720"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1719,
+   "title": "[GoogleNews] ANBSC: concorso per 16 diplomati e laureati appartenenti alle categorie protette - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1719"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1718,
+   "title": "[GoogleNews] Messina Social City, stabilizzazioni senza certezze. Tre sindacati chiedono chiarimenti sui criteri di assunzione - Voce di Popolo",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1718"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1717,
+   "title": "INPS: 53088 - Osservatorio Assegno Unico Universale: nei primi dieci mesi del 2026 erogati 16,7 miliardi euro, con riferimento",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1717"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1716,
+   "title": "INPS: Roma, 16 dicembre 2026 ASSEGNO UNICO UNIVERSALE: nei primi dieci mesi del 2026 erogati 16,7 miliardi euro, con riferimen",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1716"
+  },
+  {
+   "createdAt": "2026-12-16T16:14:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1715,
+   "title": "INPS: Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026 - INPS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1715"
+  },
   {
    "createdAt": "2026-12-16T01:27:39Z",
    "labels": [
@@ -1218,188 +1400,6 @@
    "number": 1628,
    "title": "[GoogleNews] San Michele di Ganzaria, concorso per uno specialista informatico digitale: un posto a tempo indeterminato - Sicilianews24.it",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1628"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:51Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1627,
-   "title": "[GoogleNews] Abruzzo, Provincia di Chieti: concorso per diplomati, disabili - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1627"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:50Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1626,
-   "title": "[GoogleNews] Asl Benevento: 160 assunzioni di tecnici, infermieri, OSS, medici e impiegati nel 2027, anche con nuovi concorsi - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1626"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:49Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1625,
-   "title": "[GoogleNews] Sanità Basilicata: 1.172 assunzioni nel 2027 per medici, infermieri e OSS, via libera ai piani - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1625"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1624,
-   "title": "[GoogleNews] Concorsi pubblici in provincia di Catania, posti disponibili per amministrativi, assistenti sociali e informatici - LiveUniCT – No",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1624"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:47Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1623,
-   "title": "[GoogleNews] Messina, volano accuse sui conti del Comune: la Commissione vota senza i revisori. Scurria abbandona la seduta e accusa: “è una fa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1623"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:46Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1622,
-   "title": "[GoogleNews] Concorso Azienda Ospedaliera Villa Sofia - Cervello 2026: da 169 posti - Come prepararsi - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1622"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:46Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1621,
-   "title": "[GoogleNews] Scuola e memoria a Favara: al Castello Chiaramonte i premi del concorso su Calogero Marrone - Sicilia Target",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1621"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:45Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1620,
-   "title": "[GoogleNews] Pensione sottostimata per concorso annullato, l'INPS dovrà pagare oltre 357mila euro agli eredi di una dirigente scolastica - Tecn",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1620"
-  },
-  {
-   "createdAt": "2026-12-06T14:37:52Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1619,
-   "title": "[GoogleNews] Floridia, cinque posti da istruttore di vigilanza: concorso per il Comune - Sicilianews24.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1619"
-  },
-  {
-   "createdAt": "2026-12-06T14:37:51Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1618,
-   "title": "[GoogleNews] Comune di Enna, concorso per due agenti di Polizia locale: domanda entro il 9 dicembre - Sicilianews24.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1618"
-  },
-  {
-   "createdAt": "2026-12-06T14:37:51Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1617,
-   "title": "[GoogleNews] Comune di Como assume diplomati, istruttori amministrativi, assunzioni a tempo indeterminato - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1617"
-  },
-  {
-   "createdAt": "2026-12-06T14:37:50Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1616,
-   "title": "[GoogleNews] Bovalino, Premio letterario Mario La Cava: ecco i dieci romanzi in concorso per la decima edizione - StrettoWeb",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1616"
-  },
-  {
-   "createdAt": "2026-12-06T14:37:50Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1615,
-   "title": "[GoogleNews] La magia del Natale torna nella VI municipalità, al via il concorso dei presepi - MessinaToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1615"
   }
  ]
 }
