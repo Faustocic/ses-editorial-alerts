@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-16T16:14:54+00:00",
+ "generated_at": "2026-12-17T11:51:29+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-17T11:51:28Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1737,
+   "title": "[GoogleNews] Comune di Crotone, al via il concorso pubblico per dirigente dell'Area Tecnica: domande fino al 29 dicembre - WeSud",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1737"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1736,
+   "title": "[GoogleNews] Concorsi pubblici in scadenza nella settimana dal 14 al 20 Dicembre 2026: tutti i bandi da non perdere - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1736"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1735,
+   "title": "[GoogleNews] Manovra, dal Governo 7 emendamenti. Pensioni, banche, tfr e nuove assunzioni: tutte le novità - Videosicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1735"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1734,
+   "title": "[GoogleNews] Concorso scuola 2027: posti per classe di concorso e regione (tabelle ufficiali) - Simone Concorsi",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1734"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1733,
+   "title": "[GoogleNews] I giovani e la sicurezza sul lavoro, la prevenzione si costruisce a scuola: il concorso dell’Asp Catania rivolto ai ragazzi - Be S",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1733"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1732,
+   "title": "[GoogleNews] Comune di Palermo, funzionari amministrativi: gli idonei RIPAM contestano la scelta di bandire un nuovo concorso - Palermomania.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1732"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1731,
+   "title": "[GoogleNews] Concorso docenti infanzia e primaria 2027, 7.668 posti nel bando MIM - ZOOMSud",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1731"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1730,
+   "title": "[GoogleNews] Concorso docenti 2027, 13.868 posti: domande attese fino al 30 dicembre - BlogSicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1730"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:22Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1729,
+   "title": "[GoogleNews] Acquisto scuolabus, Bono richiede chiarimenti per la mancata partecipazione al bando - Corriere di Sciacca",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1729"
+  },
+  {
+   "createdAt": "2026-12-17T11:51:22Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1728,
+   "title": "[GoogleNews] Concorso docenti 2027, in Sicilia 92 posti solo per medie e superiori. Nessuno per infanzia e primaria - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1728"
+  },
   {
    "createdAt": "2026-12-16T16:14:52Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1638,
    "title": "[GoogleNews] Condizionatori nelle scuole, Palermo resta fuori. Flc Cgil: «Ritardo inaccettabile del Comune. Il bando ha premiato i più veloci -",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1638"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1637,
-   "title": "[GoogleNews] Condizionatori a scuola, Palermo resta fuori dai fondi: il Comune ha partecipato al bando nove giorni dopo l'apertura - Tecnica de",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1637"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1636,
-   "title": "[GoogleNews] Comune di Palermo ritarda il click ed è fuori dal bando sui fondi per i condizionatori a scuola - la Repubblica",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1636"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1635,
-   "title": "[GoogleNews] Concorsi pubblici 8 dicembre, sei avvisi su inPA: il Formez cerca otto collaboratori - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1635"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:01Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1634,
-   "title": "[Scadenzario] #C Refresh di metà mese dell'hub + controllo slittamenti — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1634"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:00Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1633,
-   "title": "[Scadenzario] #18 ISEE [anno]: documenti e scadenze — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1633"
-  },
-  {
-   "createdAt": "2026-12-08T17:00:59Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1632,
-   "title": "[Scadenzario] #17 Calendario pensioni [anno] mese per mese — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1632"
-  },
-  {
-   "createdAt": "2026-12-08T17:00:58Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1631,
-   "title": "[Scadenzario] #7 Stipendi NoiPA — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1631"
-  },
-  {
-   "createdAt": "2026-12-08T17:00:57Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1630,
-   "title": "[Scadenzario] #21 ADI: rinnovo e prima mensilità al 50% — dicembre 2026",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1630"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:52Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1629,
-   "title": "[GoogleNews] Agenzia delle Entrate Bolzano: riaperto il concorso per 5 assistenti diplomati, disabili - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1629"
-  },
-  {
-   "createdAt": "2026-12-07T17:25:52Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1628,
-   "title": "[GoogleNews] San Michele di Ganzaria, concorso per uno specialista informatico digitale: un posto a tempo indeterminato - Sicilianews24.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1628"
   }
  ]
 }
