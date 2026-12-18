@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-17T11:51:29+00:00",
+ "generated_at": "2026-12-18T11:31:50+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-18T11:31:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1748,
+   "title": "[GoogleNews] Bando beni confiscati Calabria, fino a 150.000 euro per gli enti del Terzo Settore - ZOOMSud",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1748"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1747,
+   "title": "[GoogleNews] Concorso ANBSC Categorie Protette per Funzionari ed Assistenti 2027: 16 posti a tempo indeterminato - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1747"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1746,
+   "title": "[GoogleNews] Napoli, Comune di Afragola: concorsi per 7 posti, diplomati e laureati tecnici - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1746"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1745,
+   "title": "[GoogleNews] Concorsi nei Comuni e nelle Province: via libera Cosfel a 213 assunzioni, anche a tempo indeterminato - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1745"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1744,
+   "title": "[GoogleNews] Bando case popolari a Messina: le domande a partire dall'11 gennaio. Ecco i requisiti 18/12/2026 - L'eco del sud",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1744"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1743,
+   "title": "[GoogleNews] Nuovo ospedale di Siracusa, pubblicato il bando di gara: investimento da 420 milioni - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1743"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1742,
+   "title": "[GoogleNews] Concorso docenti 2027, due domande in due regioni diverse - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1742"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:44Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1741,
+   "title": "[GoogleNews] Cerimonia finale del I Concorso Interregionale \"Calogero Marrone-Il coraggio di dire no\" - SiciliaOnPress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1741"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1740,
+   "title": "[GoogleNews] Fino al 21 dicembre raccolta piccoli RAEE e concorso nelle tabaccherie T-COLLECT - Italpress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1740"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1739,
+   "title": "[GoogleNews] Regione, incentivi alle imprese per le assunzioni a tempo indeterminato e le trasformazioni dei contratti a termine - PalermoToday",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1739"
+  },
+  {
+   "createdAt": "2026-12-18T11:31:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1738,
+   "title": "[Scadenzario] #3 Cedolino pensione — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1738"
+  },
   {
    "createdAt": "2026-12-17T11:51:28Z",
    "labels": [
@@ -1246,160 +1400,6 @@
    "number": 1649,
    "title": "[GoogleNews] “Una Scalinata per Antonello”: il Comune di Messina lancia un concorso di idee rivolto alle scuole - Tempostretto",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1649"
-  },
-  {
-   "createdAt": "2026-12-09T19:15:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1648,
-   "title": "[GoogleNews] Bando natalizio, per Favara scatta il soccorso istruttorio della Regione - SiciliaTv.org",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1648"
-  },
-  {
-   "createdAt": "2026-12-09T19:15:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1647,
-   "title": "[GoogleNews] Vincitori di concorso in fuga dalla Regione: \"Serve un contratto moderno\" - LiveSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1647"
-  },
-  {
-   "createdAt": "2026-12-09T19:15:47Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1646,
-   "title": "[GoogleNews] Il posto di lavoro alla Regione non attrae più: \"Molti vincitori di concorso rinunciano all'assunzione\" - PalermoToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1646"
-  },
-  {
-   "createdAt": "2026-12-09T19:15:46Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1645,
-   "title": "[GoogleNews] Cade il mito del posto fisso, la grande fuga dalla Regione Sicilia dei vincitori di concorso - la Repubblica",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1645"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1644,
-   "title": "[GoogleNews] Concorsi pubblici, gli idonei chiedono la proroga anche per ASP e aziende ospedaliere - La Nuova Calabria",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1644"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1643,
-   "title": "[GoogleNews] Concorsi in Calabria, dimezzata la proroga delle graduatorie degli idonei: così si alimentano false speranze - Il Fatto Quotidiano",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1643"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:29Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1642,
-   "title": "[GoogleNews] Finanziaria siciliana, pioggia di assunzioni e aumenti: 750 ex sportellisti al Ciapi. Il sospetto della manovra elettorale - L'eco",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1642"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1641,
-   "title": "[GoogleNews] Stabilizzazioni Asp Catania, i contratti scaduti e il “silenzio totale”: i lavoratori chiedono certezze - QdS",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1641"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1640,
-   "title": "[GoogleNews] Servizio civile, Asp Messina partecipa al Bando per la selezione di 38 operatori volontari 02/09/2023 - L'eco del sud",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1640"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1639,
-   "title": "[GoogleNews] I fondi antiracket cancellati. Nuovo bando del Comune di Palermo - Giornale di Sicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1639"
-  },
-  {
-   "createdAt": "2026-12-08T17:01:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1638,
-   "title": "[GoogleNews] Condizionatori nelle scuole, Palermo resta fuori. Flc Cgil: «Ritardo inaccettabile del Comune. Il bando ha premiato i più veloci -",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1638"
   }
  ]
 }
