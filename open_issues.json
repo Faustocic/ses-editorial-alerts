@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-20T11:01:29+00:00",
+ "generated_at": "2026-12-21T13:25:58+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-21T13:25:57Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1779,
+   "title": "[GoogleNews] Università della Tuscia: concorso per diplomati, Settore Biblioteche - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1779"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:56Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1778,
+   "title": "[GoogleNews] Nuove assunzioni all’Asp di Enna - in sanitas",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1778"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:56Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1777,
+   "title": "[GoogleNews] AL VIA IL CONCORSO PER IL RECLUTAMENTO DI 69 ALLIEVI UFFICIALI DELL'ARMA DEI CARABINIERI - www.etnapress.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1777"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:55Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1776,
+   "title": "[GoogleNews] Catania, approvato il bilancio consolidato 2025: via libera alla stabilizzazione di 65 precari - La Sicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1776"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:55Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1775,
+   "title": "[GoogleNews] Caltanissetta. Gestione del personale del Comune, il consigliere Turturici: “Bandire concorsi pubblici significa garantire traspar",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1775"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:54Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1774,
+   "title": "[GoogleNews] \"Gli insegnanti raccontano\": al via il concorso che dà voce ai docenti - Tecnica della Scuola",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1774"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:54Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1773,
+   "title": "[GoogleNews] Bilancio consolidato 2025, via libera del Consiglio comunale con 22 voti favorevoli. Anastasi: “Un passaggio importante anche per ",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1773"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:53Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1772,
+   "title": "[GoogleNews] Decima edizione del concorso «Il Fondaco di Casalnuovo» - Reggio10Forever",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1772"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:53Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1771,
+   "title": "[GoogleNews] Concorso vigili del fuoco, contesta due quiz e viene riammesso: la rivincita di un giovane agrigentino - AgrigentoNotizie",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1771"
+  },
+  {
+   "createdAt": "2026-12-21T13:25:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1770,
+   "title": "[GoogleNews] Concorso IRVO Regione Sicilia Assistenti e Funzionari - Ecco il decreto d'approvazione graduatorie - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1770"
+  },
   {
    "createdAt": "2026-12-20T11:01:27Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1680,
    "title": "[GoogleNews] Università di Cagliari: concorso per laureati, funzionari Didattica e orientamento - Ti Consiglio",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1680"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:55Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1679,
-   "title": "[GoogleNews] Concorso Docenti Infanzia e Primaria 2027, fuori il bando da 7.668 posti: requisiti, posti per regione e come fare domanda - LiveU",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1679"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:54Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1678,
-   "title": "[GoogleNews] Provincia di Catanzaro: concorso per diplomati, ruolo amministrativo, categorie protette - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1678"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:54Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1677,
-   "title": "[GoogleNews] Messina Social City, 13,9 milioni di crediti dal Comune e assunzioni: ombre sull'azienda speciale. Scurria chiede chiarezza 10/12/",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1677"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:53Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1676,
-   "title": "[GoogleNews] Messina: Lunedì a Palazzo dei Leoni la presentazione del concorso “A Cona più bella” - 98zero",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1676"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:53Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1675,
-   "title": "[GoogleNews] Laurea valida per due classi di concorso? Il percorso abilitante si può chiedere per entrambe, ma se ne frequenta uno - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1675"
-  },
-  {
-   "createdAt": "2026-12-11T22:16:15Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1674,
-   "title": "[GoogleNews] Concorsi scuola 2026 aperta la piattaforma GUIDA Ministero per la compilazione della domanda Scadenza 30 dicembre - Zazoom Social ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1674"
-  },
-  {
-   "createdAt": "2026-12-11T22:16:14Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1673,
-   "title": "[GoogleNews] INFN: concorsi per funzionari e tecnologi in Puglia, Emilia Romagna e Lazio - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1673"
-  },
-  {
-   "createdAt": "2026-12-11T22:16:14Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1672,
-   "title": "[GoogleNews] Giovani, sicurezza e prevenzione: il concorso dell’Asp di Catania - Corriere Etneo",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1672"
-  },
-  {
-   "createdAt": "2026-12-11T22:16:13Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1671,
-   "title": "[GoogleNews] Catania, Comune Aci Sant’Antonio: concorso per laureati, disabili - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1671"
-  },
-  {
-   "createdAt": "2026-12-11T22:16:13Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1670,
-   "title": "[GoogleNews] Reggio Calabria, pressioni della ‘ndrangheta sulle assunzioni al Gom: 40 indagati - iacchite",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1670"
   }
  ]
 }
