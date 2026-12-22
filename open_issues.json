@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-21T13:25:58+00:00",
+ "generated_at": "2026-12-22T12:54:31+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-22T12:54:29Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1789,
+   "title": "[GoogleNews] Concorso docenti 2027, ecco il BANDO Infanzia e Primaria: 7.668 posti, domande dall’11 al 30 dicembre. Requisiti e prove. Dove son",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1789"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:28Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1788,
+   "title": "[GoogleNews] Città Metropolitana di Roma Capitale: concorso per laureati (qualsiasi laurea) - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1788"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1787,
+   "title": "[GoogleNews] Carabinieri, al via il concorso per il reclutamento di 69 allievi ufficiali dell’Arma - CityNow",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1787"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:27Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1786,
+   "title": "[GoogleNews] Case popolari a Catania, Bonaccorsi: «Graduatorie comunali invisibili» - Free Press Online",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1786"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1785,
+   "title": "[GoogleNews] Provincia di Taranto: concorsi per diplomati, laureati e per chi ha la licenza media e qualifica - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1785"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1784,
+   "title": "[GoogleNews] Città Metropolitana Roma Capitale: concorsi per 22 diplomati a tempo indeterminato - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1784"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1783,
+   "title": "[GoogleNews] Roma, Comune di Nettuno: concorso per laureati, anche con laurea triennale - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1783"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1782,
+   "title": "[GoogleNews] Assunzioni a tempo indeterminato in Sicilia: domande entro il 31 dicembre per i fondi - Direttasicilia.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1782"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1781,
+   "title": "[GoogleNews] Concorso infanzia e primaria, come modificare la domanda - Risoluto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1781"
+  },
+  {
+   "createdAt": "2026-12-22T12:54:22Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1780,
+   "title": "[GoogleNews] Regione: 120 funzionari in più e assunzioni per scorrimento graduatorie - SiciliaOnPress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1780"
+  },
   {
    "createdAt": "2026-12-21T13:25:57Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1690,
    "title": "[GoogleNews] Concorso docenti 2027, ecco il bando Secondaria per 6.200 posti: domande dall’11 al 30 dicembre. Requisiti, prove e graduatorie [L",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1690"
-  },
-  {
-   "createdAt": "2026-12-13T20:13:02Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1689,
-   "title": "[GoogleNews] Pronto soccorso senza medici, il concorso di Trapani e la crisi delle specializzazioni - TP24.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1689"
-  },
-  {
-   "createdAt": "2026-12-13T20:13:01Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1688,
-   "title": "[GoogleNews] Selezione Autisti AMAT 50 posti a tempo indeterminato: Terminate le prove di guida di Dicembre - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1688"
-  },
-  {
-   "createdAt": "2026-12-13T20:13:01Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1687,
-   "title": "[GoogleNews] Assunzioni imposte dalla ‘ndrangheta nella ditte di pulizie al Gom e infiltrazioni in appalti pubblici, 40 indagati dalla Dda di R",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1687"
-  },
-  {
-   "createdAt": "2026-12-13T20:13:00Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1686,
-   "title": "[GoogleNews] Martedì 15 Dicembre la “Sala degli Specchi” della Città Metropolitana di Messina (ex Provincia), la cerimonia di premiazione della",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1686"
-  },
-  {
-   "createdAt": "2026-12-13T20:12:59Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1685,
-   "title": "[GoogleNews] Il \"coraggio di dire di no\": il 16 dicembre premiazione del Concorso su Marrone - SiciliaOnPress",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1685"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:58Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1684,
-   "title": "[GoogleNews] Asp Catania, concorsi per le scuole: sicurezza sul lavoro protagonista - Free Press Online",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1684"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:57Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1683,
-   "title": "[GoogleNews] Sicurezza sul lavoro, a Catania concorsi per le scuole secondarie - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1683"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:57Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1682,
-   "title": "[GoogleNews] Sicurezza sul lavoro, l'Asp di Catania lancia concorsi per le scuole secondarie - CataniaToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1682"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:56Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1681,
-   "title": "[GoogleNews] Nuove assunzioni in Sicilia in Comuni, Asp e Conservatori: i concorsi a cui puoi candidarti - Balarm.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1681"
-  },
-  {
-   "createdAt": "2026-12-12T20:57:55Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1680,
-   "title": "[GoogleNews] Università di Cagliari: concorso per laureati, funzionari Didattica e orientamento - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1680"
   }
  ]
 }
