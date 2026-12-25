@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-24T12:43:26+00:00",
+ "generated_at": "2026-12-25T12:30:26+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-25T12:30:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1820,
+   "title": "[GoogleNews] Concorsi in Sicilia: bandi pubblici aperti e scadenze - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1820"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1819,
+   "title": "[GoogleNews] La ricerca crea lavoro, l’INGV apre sette concorsi: 19 posti tra Campania, Lazio e Sicilia - ilSud24.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1819"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:24Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1818,
+   "title": "[GoogleNews] Assunzioni AST, selezione per 42 operatori a tempo indeterminato: requisiti e come candidarsi - LiveUniCT – Notizie su Catania e U",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1818"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1817,
+   "title": "[GoogleNews] Bando intelligenza artificiale IRFIS Sicilia, fino a 50.000 euro anche per imprese individuali: domande e requisiti - Partitaiva.i",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1817"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:23Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1816,
+   "title": "[GoogleNews] Concorso 2027 per chi è già in ruolo: effetti sul punteggio per trasferimento, passaggio di ruolo e graduatoria interna. Tabelle A",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1816"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:22Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1815,
+   "title": "[GoogleNews] UniPa, bando per 180 tutor della didattica: 135 ore a 20 euro l’ora, domande entro il 6 gennaio 2027 - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1815"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:22Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1814,
+   "title": "[GoogleNews] Per il 95% degli aspiranti magistrati non vale la formula “Io speriamo che me la cavo”: al concorso solo il 5,7% supera lo scritto",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1814"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:21Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1813,
+   "title": "[GoogleNews] Bilancio all'Università di Messina: tra nuove assunzioni, ricerca e cura per gli studenti. La rettrice Giovanna Spatari traccia un",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1813"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:20Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1812,
+   "title": "[GoogleNews] Rettrice Ateneo Messina, 'bilancio anno positivo, bando per 90 nuovi ricercatori' - ANSA",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1812"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:20Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1811,
+   "title": "[GoogleNews] Lino Polimeni - REGIONE CALABRIA. CONCORSO PER UN POSTO DA PRIMARIO (22.12.26) - Pupia.tv",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1811"
+  },
+  {
+   "createdAt": "2026-12-25T12:30:05Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1810,
+   "title": "[Scadenzario] #9 Scadenze fiscali — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1810"
+  },
   {
    "createdAt": "2026-12-24T12:43:24Z",
    "labels": [
@@ -1246,160 +1400,6 @@
    "number": 1721,
    "title": "[GoogleNews] Chieti, la 2 A della scuola Antonelli vince il concorso Io, scelgo - News Istruzione",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1721"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1720,
-   "title": "[GoogleNews] Concorso Comune di Belpasso per funzionari: requisiti e come fare domanda - LiveUniCT – Notizie su Catania e Università",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1720"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:47Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1719,
-   "title": "[GoogleNews] ANBSC: concorso per 16 diplomati e laureati appartenenti alle categorie protette - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1719"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:46Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1718,
-   "title": "[GoogleNews] Messina Social City, stabilizzazioni senza certezze. Tre sindacati chiedono chiarimenti sui criteri di assunzione - Voce di Popolo",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1718"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1717,
-   "title": "INPS: 53088 - Osservatorio Assegno Unico Universale: nei primi dieci mesi del 2026 erogati 16,7 miliardi euro, con riferimento",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1717"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1716,
-   "title": "INPS: Roma, 16 dicembre 2026 ASSEGNO UNICO UNIVERSALE: nei primi dieci mesi del 2026 erogati 16,7 miliardi euro, con riferimen",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1716"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
-     "name": "inps-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1715,
-   "title": "INPS: Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026 - INPS",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1715"
-  },
-  {
-   "createdAt": "2026-12-16T01:27:39Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1714,
-   "title": "[GoogleNews] Bricofer lavora con noi: nuove assunzioni nei punti vendita del fai-da-te - Lavoro Facile",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1714"
-  },
-  {
-   "createdAt": "2026-12-16T01:27:39Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1713,
-   "title": "[GoogleNews] Concorso Tricolore vivo: bando per le scuole sull'articolo 34 della Costituzione - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1713"
-  },
-  {
-   "createdAt": "2026-12-16T01:27:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1712,
-   "title": "[GoogleNews] Concorso Scuola 2027: Bando pubblicato! 13.868 posti complessivi tra Infanzia, Primaria e Secondaria - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1712"
-  },
-  {
-   "createdAt": "2026-12-16T01:27:38Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1711,
-   "title": "[GoogleNews] Ex lavoratori Covid dell'Asp di Palermo esclusi dalla stabilizzazione, il 16 dicembre sit-in in piazza Parlamento - Quotidiano di ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1711"
-  },
-  {
-   "createdAt": "2026-12-16T01:27:37Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1710,
-   "title": "[GoogleNews] Premio Francese 2026/2027: concorso per le scuole secondarie - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1710"
   }
  ]
 }
