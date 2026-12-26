@@ -1,6 +1,174 @@
 {
- "generated_at": "2026-12-25T12:30:26+00:00",
+ "generated_at": "2026-12-26T11:52:16+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-26T11:52:15Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1832,
+   "title": "[GoogleNews] Concorso Navigazione Laghi, 100 posti da marinaio con la licenza media: domande entro il 5 gennaio - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1832"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1831,
+   "title": "[GoogleNews] Concorso INFN Catania, collaboratore tecnico elettronico con diploma: domande entro il 30 dicembre - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1831"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1830,
+   "title": "[GoogleNews] Diciassette assunzioni al Libero consorzio comunale di Ragusa - La Sicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1830"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1829,
+   "title": "[GoogleNews] Concorsi pubblici 2027, bandi per oltre 9 mila posti nella PA: cosa sapere - Sky TG24",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1829"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1828,
+   "title": "[GoogleNews] Capri Leone, concorso autista scuolabus: 1 posto indeterminato part-time con licenza media, patente D e CQC - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1828"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:12Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1827,
+   "title": "[GoogleNews] In 44 al concorso su vetrine e angoli natalizi - Il Gazzettino di Gela",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1827"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:12Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1826,
+   "title": "[GoogleNews] Una casa per Natale: a Palermo c'e chi la aspetta da tre anni — e le graduatorie sono appena uscite - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1826"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1825,
+   "title": "[GoogleNews] Argiroffi e Randazzo: “Caos in Consiglio comunale. Giunta inadeguata e pericolosa, maggioranza allo sbando vota atti illegittimi p",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1825"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1824,
+   "title": "[GoogleNews] Graduatorie definitive Emergenza Abitative - Comune di Palermo",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1824"
+  },
+  {
+   "createdAt": "2026-12-26T11:52:10Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1823,
+   "title": "[GoogleNews] La Regione assume 329 dipendenti ma in 72 rinunciano al posto: nuovi concorsi nel 2027 - AgrigentoNotizie",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1823"
+  },
+  {
+   "createdAt": "2026-12-26T11:51:54Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1822,
+   "title": "[Scadenzario] #1 Pagamenti INPS (hub) — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1822"
+  },
+  {
+   "createdAt": "2026-12-26T11:51:54Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1821,
+   "title": "[Scadenzario] #2 Pensioni — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1821"
+  },
   {
    "createdAt": "2026-12-25T12:30:25Z",
    "labels": [
@@ -1232,174 +1400,6 @@
    "number": 1733,
    "title": "[GoogleNews] I giovani e la sicurezza sul lavoro, la prevenzione si costruisce a scuola: il concorso dell’Asp Catania rivolto ai ragazzi - Be S",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1733"
-  },
-  {
-   "createdAt": "2026-12-17T11:51:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1732,
-   "title": "[GoogleNews] Comune di Palermo, funzionari amministrativi: gli idonei RIPAM contestano la scelta di bandire un nuovo concorso - Palermomania.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1732"
-  },
-  {
-   "createdAt": "2026-12-17T11:51:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1731,
-   "title": "[GoogleNews] Concorso docenti infanzia e primaria 2027, 7.668 posti nel bando MIM - ZOOMSud",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1731"
-  },
-  {
-   "createdAt": "2026-12-17T11:51:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1730,
-   "title": "[GoogleNews] Concorso docenti 2027, 13.868 posti: domande attese fino al 30 dicembre - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1730"
-  },
-  {
-   "createdAt": "2026-12-17T11:51:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1729,
-   "title": "[GoogleNews] Acquisto scuolabus, Bono richiede chiarimenti per la mancata partecipazione al bando - Corriere di Sciacca",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1729"
-  },
-  {
-   "createdAt": "2026-12-17T11:51:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1728,
-   "title": "[GoogleNews] Concorso docenti 2027, in Sicilia 92 posti solo per medie e superiori. Nessuno per infanzia e primaria - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1728"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:52Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1727,
-   "title": "[GoogleNews] Comune di Palermo, il Csa-Cisal proclama lo stato di agitazione del personale: ritardi su contratti e assunzioni - Palermomania.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1727"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:51Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1726,
-   "title": "[GoogleNews] Palermo, idonei Ripam contro il Comune: “Graduatoria pronta ma pensano a nuovo concorso” - Direttasicilia.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1726"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:51Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1725,
-   "title": "[GoogleNews] Concorso Docenti Secondaria 2027, pubblicato il bando per 6200 posti: ecco i requisiti, le prove e come fare domanda - Ti Consigli",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1725"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:50Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1724,
-   "title": "[GoogleNews] Salerno, Comunità Montana Alburni: concorso per diplomati, istruttori amministrativi - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1724"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:50Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1723,
-   "title": "[GoogleNews] Bari, Comune di Noci cerca diplomati, assunzione per l’Ufficio del Sindaco - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1723"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:49Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1722,
-   "title": "[GoogleNews] Catania, Comune di Belpasso: concorsi per laureati, ruolo funzionari (anche con laurea triennale) - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1722"
-  },
-  {
-   "createdAt": "2026-12-16T16:14:48Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1721,
-   "title": "[GoogleNews] Chieti, la 2 A della scuola Antonelli vince il concorso Io, scelgo - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1721"
   }
  ]
 }
