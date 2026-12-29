@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-28T14:43:42+00:00",
+ "generated_at": "2026-12-29T13:50:54+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-29T13:50:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1862,
+   "title": "[GoogleNews] Concorso Ministero dell’Interno 2027 per 317 Assistenti e Funzionari, diplomati e laureati - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1862"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1861,
+   "title": "[GoogleNews] Basilicata: assunzioni per addetti e centralinisti con licenza media - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1861"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1860,
+   "title": "[GoogleNews] Concorso Guardia di Finanza per 12 Tenenti, ruolo tecnico logistico amministrativo: Bando per laureati - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1860"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1859,
+   "title": "[GoogleNews] Provincia di Ragusa: 17 assunzioni per diplomati e laureati, concorsi in arrivo dal 30 Dicembre - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1859"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1858,
+   "title": "[GoogleNews] Università Mediterranea di Reggio Calabria: concorso per diplomati, collaboratori - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1858"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1857,
+   "title": "[GoogleNews] Lavoro a Messina, concorso al Centro Neurolesi Bonino Pulejo: un posto da dirigente sanitario a tempo indeterminato - Sicilianews2",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1857"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1856,
+   "title": "[GoogleNews] Stabilizzazione n. 4 Assistenti Sociali: ammessi, esclusi e convocazione al colloquio / Avvisi / Novità / Homepage - Città di Mess",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1856"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1855,
+   "title": "[GoogleNews] Stabilizzazione n. 2 Funzionari Amministrativi e n. 2 Funzionari Legali: ammessi, esclusi e convocazione al colloquio - Città di M",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1855"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:46Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1854,
+   "title": "[GoogleNews] Scuole ammesse al concorso filiera della pasta USR Sicilia - cemform",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1854"
+  },
+  {
+   "createdAt": "2026-12-29T13:50:45Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1853,
+   "title": "[GoogleNews] Agricoltori nelle aree Natura 2000: in Sicilia un bando da 20 milioni - LiveSicilia",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1853"
+  },
   {
    "createdAt": "2026-12-28T14:43:39Z",
    "labels": [
@@ -1260,146 +1400,6 @@
    "number": 1763,
    "title": "[GoogleNews] Nuovi bandi di concorso per ricercatori e professori nelle università italiane - News Istruzione",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1763"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1762,
-   "title": "[GoogleNews] Affido familiare, il Comune di Palermo lancia una campagna di sensibilizzazione: pubblicato il bando 2026 - Sicilianews24.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1762"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1761,
-   "title": "[GoogleNews] Graduatoria beneficiari Palermo – Contributo per l’accesso alle abitazioni in locazione di cui alla L.R. 1/2026 art. 57 - Comune d",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1761"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:21Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1760,
-   "title": "[GoogleNews] Spazzamento e scerbatura, Messinaservizi Bene Comune: «Nessuna esternalizzazione. Un affidamento di un anno per preparare i concor",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1760"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1759,
-   "title": "[GoogleNews] Concorsi in Comuni e Province, 213 assunzioni: posti anche in Sicilia - LiveUniCT – Notizie su Catania e Università",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1759"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:33Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1758,
-   "title": "[GoogleNews] ERSU Messina: graduatoria borse di studio anno accademico 2026/2027 - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1758"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:32Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1757,
-   "title": "[GoogleNews] Concorso alla Città Metropolitana di Palermo, si cercano due giornalisti a tempo indeterminato: come partecipare - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1757"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:32Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1756,
-   "title": "[GoogleNews] Comune di Palermo, concorso per dirigenti a tempo indeterminato: domande entro il 23 dicembre - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1756"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:31Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1755,
-   "title": "[GoogleNews] Affidamento familiare, il Comune di Palermo promuove una campagna di sensibilizzazione. Pubblicato il Bando 2026 per i contributi ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1755"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1754,
-   "title": "[GoogleNews] Comune cerca Impiegati per gli Uffici dei Servizi Sociali con Diploma: assunzioni fino a 36 mesi e selezione senza prova scritta -",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1754"
-  },
-  {
-   "createdAt": "2026-12-19T10:56:30Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1753,
-   "title": "[GoogleNews] Comune assume Funzionario Informatico anche con laurea triennale: posto fisso, concorso pubblico aperto - Concorsi Pubblici",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1753"
   }
  ]
 }
