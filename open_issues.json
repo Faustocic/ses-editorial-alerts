@@ -1,6 +1,216 @@
 {
- "generated_at": "2026-12-29T13:50:54+00:00",
+ "generated_at": "2026-12-30T13:02:57+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-30T13:02:56Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1877,
+   "title": "[GoogleNews] Ambito Territoriale Avellino: concorsi per diplomati e laureati, uffici amministrativi e tecnici - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1877"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:55Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1876,
+   "title": "[GoogleNews] Concorso Notarile 2027 per 400 posti da Notaio in tutta Italia: Bando, requisiti, domanda - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1876"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:55Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1875,
+   "title": "[GoogleNews] Università di Parma: concorso per collaboratori amministrativi, categorie protette - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1875"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:54Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1874,
+   "title": "[GoogleNews] INAF: concorsi per 52 posti, tecnologi e ricercatori a Roma - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1874"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:53Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1873,
+   "title": "[GoogleNews] Comune di Castel Gandolfo: concorso per NCC. Bando per 26 licenze e come fare domanda - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1873"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:53Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1872,
+   "title": "[GoogleNews] Pisa, Unione Valdera: concorso per diplomati, amministrativi contabili - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1872"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1871,
+   "title": "[GoogleNews] Città Metropolitana di Palermo: concorso per 7 funzionari, laurea triennale, tempo indeterminato - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1871"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1870,
+   "title": "[GoogleNews] L’Aquila, Comune di Roccaraso: concorso per operai, con scuola dell’obbligo - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1870"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1869,
+   "title": "[GoogleNews] Messina; Comune: Oteri (lega), bene le 25 stabilizzazioni in Messina social city, ma si trovi una soluzione anche per le due educa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1869"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1868,
+   "title": "[GoogleNews] Concorso Ministero dell’Interno 2027 per 317 assistenti e funzionari, posti anche in Sicilia - LiveUniCT – Notizie su Catania e Un",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1868"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:38Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1867,
+   "title": "[Scadenzario] #15 Disoccupazione agricola — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1867"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:38Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1866,
+   "title": "[Scadenzario] #8 SFL — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1866"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:37Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1865,
+   "title": "[Scadenzario] #6 ADI — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1865"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:37Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1864,
+   "title": "[Scadenzario] #5 Assegno unico — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1864"
+  },
+  {
+   "createdAt": "2026-12-30T13:02:36Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
+     "name": "scadenzario",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1863,
+   "title": "[Scadenzario] #4 NASpI — gennaio 2027",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1863"
+  },
   {
    "createdAt": "2026-12-29T13:50:51Z",
    "labels": [
@@ -1190,216 +1400,6 @@
    "number": 1778,
    "title": "[GoogleNews] Nuove assunzioni all’Asp di Enna - in sanitas",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1778"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:56Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1777,
-   "title": "[GoogleNews] AL VIA IL CONCORSO PER IL RECLUTAMENTO DI 69 ALLIEVI UFFICIALI DELL'ARMA DEI CARABINIERI - www.etnapress.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1777"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:55Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1776,
-   "title": "[GoogleNews] Catania, approvato il bilancio consolidato 2025: via libera alla stabilizzazione di 65 precari - La Sicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1776"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:55Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1775,
-   "title": "[GoogleNews] Caltanissetta. Gestione del personale del Comune, il consigliere Turturici: “Bandire concorsi pubblici significa garantire traspar",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1775"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:54Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1774,
-   "title": "[GoogleNews] \"Gli insegnanti raccontano\": al via il concorso che dà voce ai docenti - Tecnica della Scuola",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1774"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:54Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1773,
-   "title": "[GoogleNews] Bilancio consolidato 2025, via libera del Consiglio comunale con 22 voti favorevoli. Anastasi: “Un passaggio importante anche per ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1773"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:53Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1772,
-   "title": "[GoogleNews] Decima edizione del concorso «Il Fondaco di Casalnuovo» - Reggio10Forever",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1772"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:53Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1771,
-   "title": "[GoogleNews] Concorso vigili del fuoco, contesta due quiz e viene riammesso: la rivincita di un giovane agrigentino - AgrigentoNotizie",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1771"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:52Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1770,
-   "title": "[GoogleNews] Concorso IRVO Regione Sicilia Assistenti e Funzionari - Ecco il decreto d'approvazione graduatorie - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1770"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1769,
-   "title": "[GoogleNews] Concorso INAIL Collaboratori tecnici CTER 2027: 109 posti nelle Direzioni regionali - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1769"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1768,
-   "title": "[GoogleNews] Concorso ARNAS Garibaldi Assistenti e Collaboratori Amministrativi - Esito prova scritta ed orale - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1768"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1767,
-   "title": "[GoogleNews] Concorso Agenzia delle Entrate, 400 posti in Lombardia: come candidarsi - Gazzetta del Sud",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1767"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1766,
-   "title": "[GoogleNews] Concorso INAIL 2027: 109 collaboratori tecnici (CTER) per diplomati. Bando, requisiti e domanda entro il 16 gennaio - Simone Conco",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1766"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1765,
-   "title": "[GoogleNews] Concorsi per laureati in Biotecnologie Agrarie (LM-07) - Bandi e guide sulla partecipazione e la preparazione - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1765"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1764,
-   "title": "[GoogleNews] Concorso INAIL, arriva il nuovo bando per diplomati: posti anche in Sicilia, come partecipare - QdS",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1764"
-  },
-  {
-   "createdAt": "2026-12-20T11:01:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1763,
-   "title": "[GoogleNews] Nuovi bandi di concorso per ricercatori e professori nelle università italiane - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1763"
   }
  ]
 }
