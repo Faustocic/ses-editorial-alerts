@@ -1,6 +1,188 @@
 {
- "generated_at": "2026-12-30T13:02:57+00:00",
+ "generated_at": "2026-12-31T13:22:54+00:00",
  "open_issues": [
+  {
+   "createdAt": "2026-12-31T13:22:53Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1890,
+   "title": "[GoogleNews] Personale, 113 nuove assunzioni e stabilizzazioni. Sindaco e assessore incontrano i neoassunti - Comune di Catania",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1890"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1889,
+   "title": "[GoogleNews] Città Metropolitana di Catania, bando per 19 vigili a tempo pieno - CataniaToday",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1889"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:52Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1888,
+   "title": "[GoogleNews] Basilicata: assunzioni per Addetti alla segreteria, con licenza media - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1888"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:51Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1887,
+   "title": "[GoogleNews] Ministero della Salute: concorso per 10 funzionari informatici - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1887"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1886,
+   "title": "[GoogleNews] Università di Padova: concorsi per diplomati, collaboratori settori giuridico contabile, didattica e ricerca - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1886"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:50Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1885,
+   "title": "[GoogleNews] Il miglior sindaco della tua provincia: la graduatoria di tutti i 382 sindaci siciliani, numeri alla mano - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1885"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:49Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1884,
+   "title": "[GoogleNews] Messina, PalaRescifina: approvata la fattibilità per il rilancio, via libera al bando FSC - Città di Messina",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1884"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1883,
+   "title": "[GoogleNews] Catania, all’ospedale Cannizzaro 58 stabilizzazioni nel 2026: e parte il concorso per 11 infermieri del 118 - Corriere Etneo",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1883"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:48Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1882,
+   "title": "[GoogleNews] Percorsi turistici, 2,8 milioni: bando aperto a tutti i Comuni, Favara non è tra i finanziati - SiciliaOnPress",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1882"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:47Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1881,
+   "title": "[GoogleNews] Altre stabilizzazioni di precari al Cannizzaro - in sanitas",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1881"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1880,
+   "title": "INPS: DSU per il calcolo dell’ISEE: aggiornato il modello - INPS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1880"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:26Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1879,
+   "title": "INPS: Assegno unico e universale: calendario dei pagamenti 2027 - INPS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1879"
+  },
+  {
+   "createdAt": "2026-12-31T13:22:25Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1878,
+   "title": "INPS: Pensioni 2027: i nuovi importi - INPS",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1878"
+  },
   {
    "createdAt": "2026-12-30T13:02:56Z",
    "labels": [
@@ -1218,188 +1400,6 @@
    "number": 1791,
    "title": "[GoogleNews] Concorso Vigili del Fuoco, domande estranee al bando: giovane agrigentino riammesso dopo il ricorso - ilSicilia.it",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1791"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:05Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1790,
-   "title": "[GoogleNews] Bando Step Sicilia, graduatoria provvisoria per 31 progetti: oltre 315 milioni dal Pr Fesr - CataniaToday",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1790"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:29Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1789,
-   "title": "[GoogleNews] Concorso docenti 2027, ecco il BANDO Infanzia e Primaria: 7.668 posti, domande dall’11 al 30 dicembre. Requisiti e prove. Dove son",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1789"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:28Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1788,
-   "title": "[GoogleNews] Città Metropolitana di Roma Capitale: concorso per laureati (qualsiasi laurea) - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1788"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1787,
-   "title": "[GoogleNews] Carabinieri, al via il concorso per il reclutamento di 69 allievi ufficiali dell’Arma - CityNow",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1787"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:27Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1786,
-   "title": "[GoogleNews] Case popolari a Catania, Bonaccorsi: «Graduatorie comunali invisibili» - Free Press Online",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1786"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:26Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1785,
-   "title": "[GoogleNews] Provincia di Taranto: concorsi per diplomati, laureati e per chi ha la licenza media e qualifica - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1785"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:25Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1784,
-   "title": "[GoogleNews] Città Metropolitana Roma Capitale: concorsi per 22 diplomati a tempo indeterminato - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1784"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1783,
-   "title": "[GoogleNews] Roma, Comune di Nettuno: concorso per laureati, anche con laurea triennale - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1783"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1782,
-   "title": "[GoogleNews] Assunzioni a tempo indeterminato in Sicilia: domande entro il 31 dicembre per i fondi - Direttasicilia.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1782"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1781,
-   "title": "[GoogleNews] Concorso infanzia e primaria, come modificare la domanda - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1781"
-  },
-  {
-   "createdAt": "2026-12-22T12:54:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1780,
-   "title": "[GoogleNews] Regione: 120 funzionari in più e assunzioni per scorrimento graduatorie - SiciliaOnPress",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1780"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:57Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1779,
-   "title": "[GoogleNews] Università della Tuscia: concorso per diplomati, Settore Biblioteche - Ti Consiglio",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1779"
-  },
-  {
-   "createdAt": "2026-12-21T13:25:56Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1778,
-   "title": "[GoogleNews] Nuove assunzioni all’Asp di Enna - in sanitas",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1778"
   }
  ]
 }
