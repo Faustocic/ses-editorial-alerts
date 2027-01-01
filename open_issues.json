@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-31T13:22:54+00:00",
+ "generated_at": "2027-01-01T13:53:20+00:00",
  "open_issues": [
+  {
+   "createdAt": "2027-01-01T13:53:16Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1901,
+   "title": "[GoogleNews] Concorso ASP Città Bologna Specialisti e Istruttori 2027: 9 posti a tempo indeterminato - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1901"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:15Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1900,
+   "title": "[GoogleNews] Concorso Comune Casoria Istruttori Vigilanza da 10 posti: Elenco ammessi con riserva - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1900"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1899,
+   "title": "[GoogleNews] Concorso Comune Milano Collaboratori dei Servizi Museali 2027: 4 posti a tempo indeterminato - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1899"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1898,
+   "title": "[GoogleNews] Concorso Comune di Napoli Istruttori e Funzionari 2027: 42 posti per diplomati e laureati - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1898"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:14Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1897,
+   "title": "[GoogleNews] Catania, la Città Metropolitana avvia iter per l’assunzione di 19 unità per la vigilanza - Etna News 24",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1897"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1896,
+   "title": "[GoogleNews] Lavorare nella vigilanza in Sicilia: c’è un bando per 19 posti - Il Moderatore",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1896"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:13Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1895,
+   "title": "[GoogleNews] ASST Valle Olona: concorso per 10 infermieri, con alloggio gratuito per due mesi per chi abita lontano - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1895"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:12Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1894,
+   "title": "[GoogleNews] Puglia, Comune di Minervino Murge: concorsi per diplomati e laureati - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1894"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1893,
+   "title": "[GoogleNews] Comune di Firenze: concorso per funzionari tecnici ingegneri - Ti Consiglio",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1893"
+  },
+  {
+   "createdAt": "2027-01-01T13:53:11Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1892,
+   "title": "[GoogleNews] Palazzetto dello sport, corsa contro il tempo per il bando da 40 milioni riaperto a settembre: incarichi il 30 dicembre, sotto le ",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1892"
+  },
+  {
+   "createdAt": "2027-01-01T13:52:56Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1891,
+   "title": "INPS: Direzione Centrale Pensioni Direzione Centrale Relazioni Internazionali Direzione centrale Salute e Prestazioni di disab",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1891"
+  },
   {
    "createdAt": "2026-12-31T13:22:53Z",
    "labels": [
@@ -1246,160 +1400,6 @@
    "number": 1802,
    "title": "[GoogleNews] Concorso ARCS Udine, 380 posti nella sanità: 258 per infermieri. Domande entro il 21 gennaio - Younipa",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1802"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:20Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1801,
-   "title": "[GoogleNews] Concorsi pubblici: quasi 900 posti tra Agenzia delle Entrate, sanità e Accademie - SiciliaOnPress",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1801"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:19Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1800,
-   "title": "[GoogleNews] Assunzioni in Sicilia, concorsi in scadenza - Direttasicilia.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1800"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:12Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1799,
-   "title": "[GoogleNews] Concorsi aperti a dicembre 2026: 34 bandi con posti, requisiti e scadenze - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1799"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:11Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1798,
-   "title": "[GoogleNews] Concorsi aperti, la lista completa: tutti i bandi attivi e le scadenze, dalla Sicilia a tutta Italia - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1798"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:10Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1797,
-   "title": "[GoogleNews] Comune di Caltanissetta, Turturici lancia l'allarme sul personale: \"Dove sono i concorsi pubblici?\" - Seguonews",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1797"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:09Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1796,
-   "title": "[GoogleNews] Concorso docenti 2027 fuori regione: conviene provarci anche senza essere sicuri di trasferirsi? Cosa prevedono GPS e tabelle dei ",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1796"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:09Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1795,
-   "title": "[GoogleNews] Concorsi pubblici Reggio Emilia 2026: bandi aperti e scadenze - Concorsando.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1795"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:08Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1794,
-   "title": "[GoogleNews] DSA, l'Asp di Agrigento revoca il bando per 6 specialisti - Risoluto",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1794"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:07Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1793,
-   "title": "[GoogleNews] Canicattì, il plesso Don Bosco vince il concorso: La tutela della salute, diritto inviolabile dell’uomo - Giornale Centro Sicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1793"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:06Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1792,
-   "title": "[GoogleNews] Bando Step in Sicilia, pubblicata la graduatoria provvisoria: 31 progetti finanziabili con oltre 315 milioni - BlogSicilia",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1792"
-  },
-  {
-   "createdAt": "2026-12-23T12:35:05Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1791,
-   "title": "[GoogleNews] Concorso Vigili del Fuoco, domande estranee al bando: giovane agrigentino riammesso dopo il ricorso - ilSicilia.it",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1791"
   }
  ]
 }
