@@ -1,6 +1,160 @@
 {
- "generated_at": "2027-01-01T13:53:20+00:00",
+ "generated_at": "2027-01-02T12:32:44+00:00",
  "open_issues": [
+  {
+   "createdAt": "2027-01-02T12:32:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1912,
+   "title": "[GoogleNews] Concorso Ministero della Giustizia Notai 2027: bando pubblicato in Gazzetta da 400 posti - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1912"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:43Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1911,
+   "title": "[GoogleNews] Dal centro ai quartieri, Catania apre 29 nuove aree per i chioschi: pubblicato il bando - CataniaToday",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1911"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:42Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1910,
+   "title": "[GoogleNews] Concorsi di Gennaio 2027: 6.162 bandi e posti in scadenza tra finanzieri, infermieri, tecnici, AdE e Interno - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1910"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:42Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1909,
+   "title": "[GoogleNews] Concorso ASST Valle Olona Infermieri 2027: 10 posti a tempo indeterminato - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1909"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:41Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1908,
+   "title": "[GoogleNews] Concorso Comune Como Agenti Polizia Locale da 3 posti: Esiti prova scritta e criteri - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1908"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:41Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1907,
+   "title": "[GoogleNews] Concorso NCC Autisti Città di Castel Gandolfo 2027: 26 autorizzazioni per l'esercizio del servizio di Noleggio con Conducente - Co",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1907"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:40Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1906,
+   "title": "[GoogleNews] Concorso Comune Firenze Istruttori Edili e Agrari 2027: 5 posti a tempo indeterminato - Concorsando.it",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1906"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:40Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1905,
+   "title": "[GoogleNews] Due posti fissi negli uffici finanziari del Comune: concorso per ragionieri e laureati in Economia - Concorsi Pubblici",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1905"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:39Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1904,
+   "title": "[GoogleNews] Città Metropolitana di Messina, sei nuove assunzioni per rafforzare la macchina amministrativa - OraWebTv",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1904"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:39Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
+     "name": "concorsi-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1903,
+   "title": "[GoogleNews] Concorsi aperti a inizio 2027: 410 posti tra notai, polizia provinciale e tecnici comunali, tutte le scadenze - Younipa",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1903"
+  },
+  {
+   "createdAt": "2027-01-02T12:32:29Z",
+   "labels": [
+    {
+     "id": "LA_kwDOTYHnPM8AAAACrs-MUg",
+     "name": "inps-alert",
+     "description": "",
+     "color": "ededed"
+    }
+   ],
+   "number": 1902,
+   "title": "INPS: Direzione Centrale Comunicazione Direzione Centrale Pensioni Direzione Centrale Tecnologia, Informatica e Innovazione Il",
+   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1902"
+  },
   {
    "createdAt": "2027-01-01T13:53:16Z",
    "labels": [
@@ -1246,160 +1400,6 @@
    "number": 1813,
    "title": "[GoogleNews] Bilancio all'Università di Messina: tra nuove assunzioni, ricerca e cura per gli studenti. La rettrice Giovanna Spatari traccia un",
    "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1813"
-  },
-  {
-   "createdAt": "2026-12-25T12:30:20Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1812,
-   "title": "[GoogleNews] Rettrice Ateneo Messina, 'bilancio anno positivo, bando per 90 nuovi ricercatori' - ANSA",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1812"
-  },
-  {
-   "createdAt": "2026-12-25T12:30:20Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1811,
-   "title": "[GoogleNews] Lino Polimeni - REGIONE CALABRIA. CONCORSO PER UN POSTO DA PRIMARIO (22.12.26) - Pupia.tv",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1811"
-  },
-  {
-   "createdAt": "2026-12-25T12:30:05Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqKG-A",
-     "name": "scadenzario",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1810,
-   "title": "[Scadenzario] #9 Scadenze fiscali — gennaio 2027",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1810"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1809,
-   "title": "[GoogleNews] Università di Messina, la rettrice Spatari traccia il bilancio: «Un anno positivo, 90 concorsi per ricercatori e nuove opportunità",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1809"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:24Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1808,
-   "title": "[GoogleNews] ASP Ragusa, graduatoria urgente per infermieri a tempo determinato: domande entro il 29 dicembre - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1808"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1807,
-   "title": "[GoogleNews] Palazzolo Acreide, concorso Polizia Locale: 1 posto fisso con diploma, domande entro il 18 gennaio - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1807"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:23Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1806,
-   "title": "[GoogleNews] Emergenza abitativa 2026: approvate le graduatorie definitive a Palermo - News Istruzione",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1806"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1805,
-   "title": "[GoogleNews] Concorsi Sicilia, Comuni del Catanese assumono: posti per diplomati e laureati - LiveUniCT – Notizie su Catania e Università",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1805"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:22Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1804,
-   "title": "[GoogleNews] Comune cerca Funzionari Amministrativi: incarico professionale fino a 44.547 euro, selezione per titoli e colloquio - Concorsi Pub",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1804"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:21Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1803,
-   "title": "[GoogleNews] Democrazia partecipata 2026, riscontrato un errore tecnico nell’estrazione dei dati: in corso la rettifica degli atti - Città di M",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1803"
-  },
-  {
-   "createdAt": "2026-12-24T12:43:20Z",
-   "labels": [
-    {
-     "id": "LA_kwDOTYHnPM8AAAACrqGEzA",
-     "name": "concorsi-alert",
-     "description": "",
-     "color": "ededed"
-    }
-   ],
-   "number": 1802,
-   "title": "[GoogleNews] Concorso ARCS Udine, 380 posti nella sanità: 258 per infermieri. Domande entro il 21 gennaio - Younipa",
-   "url": "https://github.com/Faustocic/ses-editorial-alerts/issues/1802"
   }
  ]
 }
